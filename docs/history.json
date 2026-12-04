@@ -2117,5 +2117,17 @@
     "stress_index": 67,
     "iri_elnino_prob": 100,
     "pdo": -2.71
+  },
+  {
+    "date": "2026-12-04T22:06:24.493408+00:00",
+    "oni": 2.73,
+    "nino34": 3.2,
+    "soi": -1.9,
+    "dmi": 0.146,
+    "rainfall_departure_pct": -31,
+    "alert_status": "El Niño Advisory",
+    "stress_index": 66,
+    "iri_elnino_prob": 100,
+    "pdo": -2.71
   }
 ]
