@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T05:11:03.569068+00:00",
+  "last_updated": "2026-12-11T07:14:07.443697+00:00",
   "metrics": {
     "oni": {
       "metric": "ONI",
@@ -10,7 +10,7 @@
       "previous_value": 2.51,
       "source": "NOAA/CPC ONI",
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
-      "fetched_at": "2026-12-10T05:11:03.945483+00:00",
+      "fetched_at": "2026-12-11T07:14:07.907498+00:00",
       "status": "ok"
     },
     "nino34": {
@@ -25,19 +25,19 @@
       "nino4_anom": 1.36,
       "source": "NOAA/CPC Niño-3.4 Monthly",
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices",
-      "fetched_at": "2026-12-10T05:11:04.480896+00:00",
+      "fetched_at": "2026-12-11T07:14:08.447941+00:00",
       "status": "ok"
     },
     "enso_status": {
       "metric": "ENSO Alert Status",
       "alert_status": "El Niño Advisory",
-      "nino34_weekly": 3.6,
-      "elnino_probability": 79,
-      "strong_elnino_probability": 79,
+      "nino34_weekly": 2.3,
+      "elnino_probability": 81,
+      "strong_elnino_probability": 81,
       "unit": "%",
       "source": "NOAA/CPC ENSO Discussion",
       "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "fetched_at": "2026-12-10T05:11:04.879861+00:00",
+      "fetched_at": "2026-12-11T07:14:08.922901+00:00",
       "status": "ok"
     },
     "soi": {
@@ -48,7 +48,7 @@
       "interpretation": "near neutral",
       "source": "NOAA/PSL SOI",
       "source_url": "https://psl.noaa.gov/data/correlation/soi.data",
-      "fetched_at": "2026-12-10T05:11:05.033844+00:00",
+      "fetched_at": "2026-12-11T07:14:09.117972+00:00",
       "status": "ok"
     },
     "iod_dmi": {
@@ -60,15 +60,15 @@
       "period": "May 2026",
       "source": "NOAA/PSL DMI (IOD)",
       "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
-      "fetched_at": "2026-12-10T05:11:05.183573+00:00",
+      "fetched_at": "2026-12-11T07:14:09.305681+00:00",
       "status": "ok",
       "note": "DMI data lags 1-2 months; this is normal for this dataset"
     },
     "imd_rainfall": {
       "metric": "IMD Subdivision Rainfall",
-      "country_actual_mm": 76.3,
-      "country_normal_mm": 109.7,
-      "country_departure_pct": -30,
+      "country_actual_mm": 76.5,
+      "country_normal_mm": 110.2,
+      "country_departure_pct": -31,
       "country_category": "Deficient",
       "category_counts": {
         "Large Excess": {
@@ -108,7 +108,7 @@
           "category_code": "D"
         },
         "nmmt": {
-          "departure_pct": -32,
+          "departure_pct": -33,
           "category": "Deficient",
           "category_code": "D"
         },
@@ -118,7 +118,7 @@
           "category_code": "D"
         },
         "gangetic_wb": {
-          "departure_pct": 9,
+          "departure_pct": 8,
           "category": "Normal",
           "category_code": "N"
         },
@@ -128,7 +128,7 @@
           "category_code": "E"
         },
         "bihar": {
-          "departure_pct": 5,
+          "departure_pct": 4,
           "category": "Normal",
           "category_code": "N"
         },
@@ -138,32 +138,32 @@
           "category_code": "N"
         },
         "west_up": {
-          "departure_pct": 16,
+          "departure_pct": 15,
           "category": "Normal",
           "category_code": "N"
         },
         "uttarakhand": {
-          "departure_pct": 31,
+          "departure_pct": 35,
           "category": "Excess",
           "category_code": "E"
         },
         "haryana_delhi": {
-          "departure_pct": 150,
+          "departure_pct": 146,
           "category": "Large Excess",
           "category_code": "LE"
         },
         "punjab": {
-          "departure_pct": 84,
+          "departure_pct": 91,
           "category": "Large Excess",
           "category_code": "LE"
         },
         "himachal_pradesh": {
-          "departure_pct": -8,
+          "departure_pct": 4,
           "category": "Normal",
           "category_code": "N"
         },
         "jammu_kashmir": {
-          "departure_pct": 7,
+          "departure_pct": 6,
           "category": "Normal",
           "category_code": "N"
         },
@@ -173,12 +173,12 @@
           "category_code": "LD"
         },
         "east_rajasthan": {
-          "departure_pct": -51,
+          "departure_pct": -52,
           "category": "Deficient",
           "category_code": "D"
         },
         "odisha": {
-          "departure_pct": 44,
+          "departure_pct": 43,
           "category": "Excess",
           "category_code": "E"
         },
@@ -228,7 +228,7 @@
           "category_code": "N"
         },
         "andaman_nicobar": {
-          "departure_pct": 7,
+          "departure_pct": 6,
           "category": "Normal",
           "category_code": "N"
         },
@@ -243,12 +243,12 @@
           "category_code": "LD"
         },
         "tamilnadu": {
-          "departure_pct": -21,
+          "departure_pct": -22,
           "category": "Deficient",
           "category_code": "D"
         },
         "coastal_karnataka": {
-          "departure_pct": -31,
+          "departure_pct": -32,
           "category": "Deficient",
           "category_code": "D"
         },
@@ -258,7 +258,7 @@
           "category_code": "LD"
         },
         "south_interior_karnataka": {
-          "departure_pct": -35,
+          "departure_pct": -36,
           "category": "Deficient",
           "category_code": "D"
         },
@@ -268,16 +268,16 @@
           "category_code": "D"
         },
         "lakshadweep": {
-          "departure_pct": -30,
+          "departure_pct": -31,
           "category": "Deficient",
           "category_code": "D"
         }
       },
-      "report_period": "01-10-2026 to 09-12-2026",
+      "report_period": "01-10-2026 to 10-12-2026",
       "unit": "mm / %departure",
       "source": "IMD Subdivision Rainfall",
       "source_url": "https://mausam.imd.gov.in/Rainfall/SUBDIVISION_RAINFALL_DISTRIBUTION_COUNTRY_INDIA_cd.pdf",
-      "fetched_at": "2026-12-10T05:11:08.743046+00:00",
+      "fetched_at": "2026-12-11T07:14:12.240458+00:00",
       "status": "ok"
     },
     "imd_lrf": {
@@ -289,7 +289,7 @@
       "issue_date": "13 April,2026",
       "source": "IMD Long Range Forecast",
       "source_url": "https://mausam.imd.gov.in/Forecast/marquee_data/Long%20Range%20Forecast%20for%20Southwest%20Monsoon%20Season%20Rainfall_Press_release_13.4.2026.pdf",
-      "fetched_at": "2026-12-10T05:11:12.469913+00:00",
+      "fetched_at": "2026-12-11T07:14:15.273618+00:00",
       "status": "ok"
     },
     "cwc_reservoir": {
@@ -297,7 +297,7 @@
       "value": null,
       "source": "CWC Reservoir Storage",
       "source_url": "https://cwc.gov.in/en/reservoir-level-storage-bulletin",
-      "fetched_at": "2026-12-10T05:11:46.810912+00:00",
+      "fetched_at": "2026-12-11T07:14:52.247499+00:00",
       "status": "stale",
       "error": "Could not find latest reservoir bulletin PDF URL",
       "note": "CWC reservoir bulletin is updated weekly (Thursdays). PDF parsing is brittle."
@@ -312,7 +312,7 @@
       "sowing_window": "Kharif sowing runs June-August, peaking in July. Depends on monsoon onset and early rainfall.",
       "source": "Dept of Agriculture - Kharif Sowing",
       "source_url": "https://agricoop.gov.in/en/StatisticsReport",
-      "fetched_at": "2026-12-10T05:12:07.679587+00:00",
+      "fetched_at": "2026-12-11T07:15:11.857743+00:00",
       "status": "stale",
       "note": "Official kharif sowing data source (agricoop.gov.in) has persistent SSL issues. Weekly reports typically start late June."
     },
@@ -324,7 +324,7 @@
       "forecast_season": "July–September 2026",
       "source": "IRI/Columbia ENSO Forecast",
       "source_url": "https://iri.columbia.edu/our-expertise/climate/forecasts/enso/current/",
-      "fetched_at": "2026-12-10T05:12:07.986843+00:00",
+      "fetched_at": "2026-12-11T07:15:12.288293+00:00",
       "status": "ok"
     },
     "pdo": {
@@ -336,13 +336,13 @@
       "india_impact_note": "Negative PDO can weaken El Nino's drought effect on India — a mitigating factor",
       "source": "NOAA/PSL PDO",
       "source_url": "https://psl.noaa.gov/data/correlation/pdo.data",
-      "fetched_at": "2026-12-10T05:12:08.136771+00:00",
+      "fetched_at": "2026-12-11T07:15:12.475263+00:00",
       "status": "ok"
     }
   },
-  "stress_index": 65,
+  "stress_index": 66,
   "elnino_blended": {
-    "blended_probability": 88.9,
+    "blended_probability": 89.4,
     "components": [
       {
         "source": "IRI/Columbia",
@@ -351,7 +351,7 @@
       },
       {
         "source": "NOAA CPC",
-        "probability": 79.0,
+        "probability": 81.0,
         "weight": 25.0
       },
       {
