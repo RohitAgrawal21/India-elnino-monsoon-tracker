@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:05:10.016776+00:00",
+  "generated_at": "2026-12-27T19:04:54.699587+00:00",
   "source": "Yahoo Finance (NSE sector indices)",
   "benchmark": "Nifty 50 (^NSEI)",
   "methodology": "Excess return = sector index % change - Nifty50 % change over same period. Monthly close-to-close.",
